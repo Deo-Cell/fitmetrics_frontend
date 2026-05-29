@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/purity */
 import { ReactNode, useEffect, useRef, useState, useMemo, CSSProperties } from "react";
 import { motion, useInView } from "framer-motion";
 

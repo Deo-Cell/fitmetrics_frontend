@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 interface WorkoutTypeConfig {
   label: string;
   cls: string;

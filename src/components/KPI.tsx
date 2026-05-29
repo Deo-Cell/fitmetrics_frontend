@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 import Icon from './Icon';
 
 export function sparkline(values: number[], w = 200, h = 32, pad = 2) {
